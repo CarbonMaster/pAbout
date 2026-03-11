@@ -1,0 +1,112 @@
+[
+    {
+        "id": "7663e2a4-58ef-4cc4-a382-c47822b106b5",
+        "name": "General",
+        "plugin": "divams_spreadsheets_for_obsidian",
+        "config": {
+            "columnlen": {
+                "0": 134,
+                "1": 114,
+                "2": 99,
+                "3": 81,
+                "4": 176
+            },
+            "customWidth": {
+                "0": 1,
+                "1": 1,
+                "2": 1,
+                "3": 1,
+                "4": 1
+            },
+            "merge": {},
+            "rowlen": {}
+        },
+        "celldata": [
+            {
+                "r": 0,
+                "c": 0,
+                "v": {
+                    "m": "Title",
+                    "ct": {
+                        "fa": "General",
+                        "t": "g"
+                    },
+                    "v": "Title"
+                }
+            },
+            {
+                "r": 0,
+                "c": 1,
+                "v": {
+                    "m": "Qt.",
+                    "ct": {
+                        "fa": "@",
+                        "t": "s"
+                    },
+                    "v": "Qt."
+                }
+            },
+            {
+                "r": 0,
+                "c": 2,
+                "v": {
+                    "m": "Single unit cost",
+                    "ct": {
+                        "fa": "General",
+                        "t": "g"
+                    },
+                    "v": "Single unit cost"
+                }
+            },
+            {
+                "r": 0,
+                "c": 3,
+                "v": {
+                    "m": "Sum cost",
+                    "ct": {
+                        "fa": "General",
+                        "t": "g"
+                    },
+                    "v": "Sum cost"
+                }
+            },
+            {
+                "r": 0,
+                "c": 4,
+                "v": {
+                    "m": "Buyer",
+                    "ct": {
+                        "fa": "General",
+                        "t": "g"
+                    },
+                    "v": "Buyer"
+                }
+            },
+            {
+                "r": 0,
+                "c": 5,
+                "v": {
+                    "m": "Bought from",
+                    "ct": {
+                        "fa": "General",
+                        "t": "g"
+                    },
+                    "v": "Bought from"
+                }
+            },
+            {
+                "r": 0,
+                "c": 6,
+                "v": {
+                    "m": "URL Link",
+                    "ct": {
+                        "fa": "General",
+                        "t": "g"
+                    },
+                    "v": "URL Link"
+                }
+            }
+        ],
+        "calcChain": []
+    }
+]
